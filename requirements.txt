@@ -1,0 +1,23 @@
+# Core Data Science Libraries
+# Using >= for Python 3.13 compatibility
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Machine Learning
+scikit-learn>=1.4.0
+
+# Jupyter
+jupyter>=1.0.0
+ipykernel>=6.29.0
+notebook>=7.0.0
+
+# Data Processing & Utilities
+scipy>=1.12.0    # Scientific computing
+openpyxl>=3.1.0  # For Excel file support
+
+# Optional
+ydata-profiling>=4.6.0  # Automated EDA reports (replaces pandas-profiling)
