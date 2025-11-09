@@ -6,12 +6,6 @@ A comprehensive data science project analyzing the Electric Vehicle (EV) market 
 
 This analysis explores the current state of the electric vehicle market by examining key specifications including battery capacity, driving range, charging capabilities, performance metrics, and physical characteristics. Through rigorous exploratory data analysis and hypothesis testing, we uncovered significant patterns in EV technology, identified geographic specialization in vehicle design philosophy, and quantified fundamental performance trade-offs.
 
-**Analysis Highlights:**
-- 478 vehicles analyzed with 19 specifications
-- 8 publication-quality visualizations at 300 DPI
-- Statistical rigor: ANOVA, correlation analysis, hypothesis testing
-- 50+ page comprehensive analysis report
-- Actionable insights for consumers, manufacturers, and policymakers
 
 ## Dataset
 
@@ -48,11 +42,11 @@ EV-Data-Analysis/
 │
 ├── src/
 │   ├── utils.py                              # Reusable helper functions
-│   └── generate_report_figures.py            # Script to generate publication-quality figures
+│   └── generate_report_figures.py            # Script to generate figures
 │
 ├── reports/
-│   ├── EV_Analysis_Report.md                 # Comprehensive 50+ page analysis report
-│   └── figures/                              # 8 high-quality visualizations (300 DPI)
+│   ├── EV_Analysis_Report.md                 # Comprehensive analysis report
+│   └── figures/                              
 │       ├── 01_range_distribution.png
 │       ├── 02_battery_vs_range.png
 │       ├── 03_geographic_comparison.png
@@ -147,11 +141,11 @@ jupyter notebook
 
 ## Key Findings
 
-**📊 Full Report:** [EV_Analysis_Report.md](reports/EV_Analysis_Report.md) (50+ pages with detailed analysis)
+**📊 Full Report:** [EV_Analysis_Report.md](reports/EV_Analysis_Report.md)
 
 ### 1. Battery & Range Insights
 
-**Battery Capacity is King**
+**Battery Capacity is Crucial**
 - **Correlation:** r = 0.86, R² = 0.74 (p < 0.001)
 - Battery capacity explains **74% of driving range variance**
 - For every 1 kWh increase, range increases ~5.4 km
@@ -160,7 +154,7 @@ jupyter notebook
 **Efficiency Matters**
 - Average efficiency: 163 Wh/km (range: 109-370 Wh/km)
 - Most efficient: Tesla Model 3 (109 Wh/km), Hyundai Ioniq 6 (112 Wh/km)
-- Segment differences highly significant (ANOVA: F=29.82, p<10⁻⁵⁶)
+- Segment differences highly significant (ANOVA: F=29.82, p<0.001)
 - Compact cars: 142 Wh/km avg vs Luxury: 179 Wh/km avg (26% penalty)
 
 ### 2. Geographic Specialization
@@ -251,61 +245,20 @@ jupyter notebook
 
 All major findings supported by rigorous hypothesis testing:
 - Battery-Range correlation: r=0.86, p<0.001 ✅
-- Segment efficiency differences: F=29.82, p<10⁻⁵⁶ ✅
-- Drivetrain performance impact: F=127.04, p<10⁻⁴⁴ ✅
-- AWD efficiency penalty: t=10.23, p<10⁻²¹ ✅
+- Segment efficiency differences: F=29.82, p<0.001 ✅
+- Drivetrain performance impact: F=127.04, p<0.001 ✅
+- AWD efficiency penalty: t=10.23, p<0.001 ✅
 
-## Visualizations
-
-**8 Publication-Quality Figures (300 DPI):**
-
-All figures available in [reports/figures/](reports/figures/)
-
-1. **Range Distribution** - Histogram with KDE showing near-normal distribution (mean 393 km)
-2. **Battery vs Range** - Scatter plot with regression line (R²=0.74) colored by country
-3. **Geographic Comparison** - 4-panel violin plot comparison across top 5 countries
-4. **Drivetrain Performance** - 3-panel comparison of acceleration, top speed, and efficiency
-5. **Market Segmentation** - Horizontal bar chart showing SUV dominance (51%)
-6. **Correlation Heatmap** - Lower-triangular matrix of 12 key specifications
-7. **Best-in-Class** - 5-panel ranking of top performers in each category
-8. **Efficiency by Segment** - Violin plot with ANOVA results (F=29.82)
 
 ## Future Enhancements
 
 **Potential Extensions:**
 - **Pricing Analysis:** Incorporate MSRP data for cost-per-km and value analysis
 - **Longitudinal Study:** Track specification evolution from 2015-2025
-- **Real-World Validation:** Compare WLTP/EPA range to user-reported data
-- **Predictive Modeling:** Machine learning models for range prediction
 - **Total Cost of Ownership:** Factor in charging costs, maintenance, depreciation
 - **Interactive Dashboard:** Streamlit/Dash app for dynamic exploration
 - **Environmental Impact:** Life-cycle analysis including manufacturing emissions
 
-## Project Status
-
-✅ **Completed - Phase 1: Data Analysis**
-
-**Completed Components:**
-- [x] Project setup and environment configuration
-- [x] Data exploration (478 vehicles, 22 features analyzed)
-- [x] Data cleaning pipeline (dropped 4 features, imputed 35 values, added country feature)
-- [x] Comprehensive exploratory data analysis (11 sections, 25+ visualizations)
-- [x] Statistical hypothesis testing (ANOVA, t-tests, correlations)
-- [x] Publication-quality figure generation (8 figures at 300 DPI)
-- [x] Comprehensive analysis report (50+ pages with full methodology)
-- [x] Documentation (README updated with key findings)
-
-**Project Deliverables:**
-1. ✅ Three Jupyter notebooks (exploration, cleaning, EDA)
-2. ✅ Clean dataset (ev_data_cleaned.csv)
-3. ✅ Eight high-quality visualizations
-4. ✅ Comprehensive analysis report (EV_Analysis_Report.md)
-5. ✅ Reusable utility functions (utils.py, generate_report_figures.py)
-
-**Potential Future Extensions:**
-- Machine learning modeling for range prediction
-- Interactive dashboard development
-- Pricing and TCO analysis
 
 ## Reproducibility
 
@@ -338,50 +291,3 @@ python generate_report_figures.py
 # Open reports/EV_Analysis_Report.md in any Markdown viewer
 ```
 
-**System Requirements:**
-- Python 3.11+
-- 4GB RAM minimum
-- ~100MB disk space
-
-## Project Highlights
-
-**Why This Project Stands Out:**
-- ✨ **Comprehensive Scope:** End-to-end data science workflow from raw data to insights
-- 📊 **Statistical Rigor:** Hypothesis testing with ANOVA, t-tests, correlation analysis
-- 🎨 **Professional Visualizations:** 8 publication-quality figures at 300 DPI
-- 📝 **Thorough Documentation:** 50+ page report with complete methodology
-- 🔬 **Real-World Impact:** Actionable insights for consumers, manufacturers, and policymakers
-- 🧹 **Clean Code:** Reusable functions, well-commented notebooks, reproducible results
-
-**Skills Demonstrated:**
-- Data cleaning and preprocessing (handling missing values, type conversion, feature engineering)
-- Exploratory data analysis with statistical validation
-- Advanced data visualization (matplotlib, seaborn, plotly)
-- Hypothesis testing and inferential statistics
-- Technical writing and data storytelling
-- Python best practices and reproducible research
-
-## License
-
-This project uses data licensed under CC BY 4.0. Analysis and code are available for educational and portfolio purposes.
-
-## Citation
-
-If you use this analysis or methodology in your work, please cite:
-
-```
-Electric Vehicle Specifications Analysis (2025)
-GitHub: [Repository URL]
-Author: [Your Name]
-Dataset: Kaggle - Electric Vehicle Specifications Dataset 2025
-```
-
-## Contact
-
-For questions, suggestions, or collaboration opportunities, please open an issue in this repository.
-
----
-
-**Project Tags:** `data-science` `python` `pandas` `data-analysis` `data-visualization` `statistics` `EV` `electric-vehicles` `exploratory-data-analysis` `jupyter-notebook`
-
-*This project demonstrates proficiency in Python, pandas, data visualization, statistical analysis, and technical communication - core skills for data science and analytics roles.*
