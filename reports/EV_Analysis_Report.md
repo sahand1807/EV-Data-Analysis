@@ -4,14 +4,14 @@
 
 ---
 
-## Executive Summary
+## Abstract
 
 This report presents a comprehensive analysis of 478 electric vehicles from 59 brands across the global market. Through rigorous exploratory data analysis, statistical testing, and visualization, we uncovered significant patterns in EV technology, performance characteristics, and market segmentation. Our analysis reveals strong correlations between battery capacity and driving range (R² = 0.74), distinct geographic technology philosophies, and significant performance trade-offs across drivetrain configurations.
 
 **Key Highlights:**
 - **Battery capacity** is the strongest predictor of driving range, explaining 74% of variance
 - **Geographic specialization**: Germany leads in performance, USA in battery size, China in efficiency
-- **SUVs dominate** the market at 51%, with significant segment-level efficiency differences (ANOVA: F=29.82, p<10⁻⁵⁶)
+- **SUVs dominate** the market at 51%, with significant segment-level efficiency differences (ANOVA: F=29.82, p<0.001)
 - **Drivetrain hierarchy**: AWD offers fastest acceleration but worst efficiency; RWD provides best energy efficiency
 
 ---
@@ -776,23 +776,6 @@ With range now adequate for most use cases, **charging speed** emerges as the ne
 - Vehicle-to-grid (V2G) technology adoption
 - Policy changes (subsidies, emissions regulations)
 
-### 7.4 Limitations of This Study
-
-1. **Temporal snapshot:** Data represents 2024-2025 models; EV technology evolves rapidly
-2. **Specification-focused:** No pricing, reliability, or real-world usage data
-3. **Geographic bias:** Dataset overrepresents European/German vehicles (31%)
-4. **WLTP/EPA variation:** Range figures use different test cycles by region (not directly comparable)
-5. **Missing variables:** Weight, drag coefficient, real-world efficiency data would enhance analysis
-6. **Sample selection:** Only current production vehicles; excludes concept cars and discontinued models
-
-### 7.5 Recommendations for Future Research
-
-1. **Longitudinal analysis:** Track specification evolution over time (2015-2025)
-2. **Price-performance modeling:** Incorporate MSRP data for value analysis
-3. **Real-world validation:** Compare WLTP/EPA range to user-reported data
-4. **Total cost of ownership:** Factor in charging costs, maintenance, depreciation
-5. **Environmental impact:** Life-cycle analysis including manufacturing and disposal
-6. **Regional infrastructure analysis:** Correlate vehicle specifications with charging network density
 
 ---
 
@@ -937,69 +920,4 @@ EV-Data-Analysis/
 | car_body_type | 7 | SUV (244), Sedan (112), Hatchback (87) |
 | country | 16 | Germany (148), USA (84), China (56) |
 
-### 8.7 Figure Captions (Complete List)
 
-1. **Figure 1 - Range Distribution:** Histogram with kernel density estimate showing near-normal distribution of EV driving range. Mean (393 km) and median (398 km) are nearly identical, indicating symmetric distribution. Statistics box shows full distributional summary.
-
-2. **Figure 2 - Battery vs Range:** Scatter plot with linear regression line demonstrating strong positive correlation (R² = 0.74) between battery capacity and driving range. Points colored by country reveal geographic patterns in battery sizing strategy.
-
-3. **Figure 3 - Geographic Comparison:** Four-panel violin plot comparison of range, battery capacity, efficiency, and acceleration across top 5 EV-producing countries. Quartile lines show distributional differences. Panels sorted by median value for intuitive comparison.
-
-4. **Figure 4 - Drivetrain Comparison:** Three-panel violin plot showing acceleration performance, top speed, and efficiency across AWD, FWD, and RWD configurations. Demonstrates performance-efficiency trade-off between drivetrain types.
-
-5. **Figure 5 - Market Segmentation:** Horizontal bar chart of vehicle count by body type. SUVs dominate at 51% market share. Percentage labels provide market share context. Colors distinguish body types.
-
-6. **Figure 6 - Correlation Heatmap:** Lower-triangular correlation matrix of 12 key numeric features. Color scale from red (negative) through white (zero) to blue (positive). Strongest correlation: battery-range (0.86). Reveals multicollinearity patterns.
-
-7. **Figure 7 - Best-in-Class:** Five-panel horizontal bar charts showing top 5 performers in longest range, fastest acceleration, highest top speed, most efficient, and largest battery categories. Vehicle names and values displayed inside bars for clean presentation.
-
-8. **Figure 8 - Efficiency by Segment:** Violin plot of energy efficiency (Wh/km) across vehicle segments, sorted by median efficiency. Median values labeled above each distribution. ANOVA result box confirms statistical significance (F=29.82, p<0.001).
-
-### 8.8 Acknowledgments
-
-**Data Source:**
-- Dataset compiled by Urvish Ahir (Kaggle)
-- Original data scraped from EV-Database.org
-- Licensed under CC BY 4.0
-
-**Tools:**
-- Python Software Foundation
-- Project Jupyter
-- Matplotlib, Seaborn, Plotly development teams
-- NumPy, Pandas, SciPy communities
-
-**Analysis Framework:**
-- Inspired by automotive industry analysis standards
-- Statistical methods following APA guidelines
-- Visualization best practices from Tufte and Few
-
----
-
-## Document Information
-
-**Report Title:** Electric Vehicle Specifications Analysis Report
-
-**Author:** Data Science Portfolio Project
-
-**Date:** November 2025
-
-**Version:** 1.0
-
-**Analysis Period:** 2024-2025 Model Year Vehicles
-
-**Dataset Version:** Electric Vehicle Specifications Dataset 2025 (Kaggle)
-
-**Contact:** See repository for questions or collaboration opportunities
-
-**Citation:**
-```
-EV Specifications Analysis (2025). Comprehensive analysis of 478 electric
-vehicles from 59 global manufacturers. Retrieved from:
-[Repository URL]
-```
-
----
-
-**End of Report**
-
-*This analysis represents a comprehensive exploration of the current electric vehicle market through statistical analysis and data visualization. All findings are reproducible through the provided Jupyter notebooks and Python scripts.*
